@@ -26,7 +26,7 @@
     "Malgun Gothic", sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco,
     Consolas, monospace;
-  --max-width: 1160px;
+  --max-width: 1080px;
 }
 
 [data-theme="dark"] {
@@ -203,21 +203,29 @@ h3 {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
+  gap: 12px;
   min-height: 68px;
+  min-width: 0;
 }
 
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   text-decoration: none;
   color: var(--text);
   font-family: var(--font-serif);
   font-weight: 600;
   font-size: 1.08rem;
-  white-space: nowrap;
+  min-width: 0;
+  flex: 1 1 auto;
   min-height: 44px;
+}
+
+.brand span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .brand:hover {
@@ -230,6 +238,7 @@ h3 {
   border-radius: 6px;
   object-fit: cover;
   border: 1px solid var(--border);
+  flex-shrink: 0;
 }
 
 .nav-links {
@@ -258,7 +267,7 @@ h3 {
 .header-controls {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   flex-shrink: 0;
 }
 
@@ -495,7 +504,6 @@ h3 {
   width: 18px;
   height: 18px;
   flex-shrink: 0;
-  display: block;
 }
 
 /* Metrics Row */
@@ -932,6 +940,36 @@ h3 {
 @media (max-width: 680px) {
   .container {
     padding: 0 16px;
+  }
+
+  .header-inner {
+    gap: 8px;
+    min-height: 60px;
+  }
+
+  .brand {
+    font-size: 0.96rem;
+    gap: 6px;
+  }
+
+  .brand-logo {
+    width: 28px;
+    height: 28px;
+  }
+
+  .header-controls {
+    gap: 6px;
+  }
+
+  .lang-select {
+    max-width: 112px;
+    padding: 6px 8px;
+    font-size: 0.82rem;
+  }
+
+  .icon-btn {
+    width: 38px;
+    height: 38px;
   }
 
   .section {
