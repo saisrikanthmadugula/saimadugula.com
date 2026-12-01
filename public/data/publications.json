@@ -68,7 +68,7 @@
     {
       "id": "2608.23060",
       "source": "arXiv",
-      "title": "Atomic Common-Day Invoice Clearing under Causal Daily Scheduling",
+      "title": "Atomic Common-Day Invoice Clearing under Causal Daily Scheduling: Path-Enabled and Bounded-Cycle Policies",
       "authors": [
         "Sai Srikanth Madugula",
         "Peplluis Esteva de la Rosa",
@@ -93,7 +93,7 @@
     {
       "id": "2607.13998",
       "source": "arXiv",
-      "title": "The Dynamic Verifiable Multi-Agent Human Agentic Loyalty Loop (DVM-HALL) and NHAS",
+      "title": "The Dynamic Verifiable Multi-Agent Human Agentic Loyalty Loop (DVM-HALL) Model and the Net Human-Agent Score (NHAS) in Autonomous Commerce",
       "authors": [
         "Sai Srikanth Madugula",
         "Peplluis Esteva de la Rosa"
@@ -139,7 +139,7 @@
     {
       "id": "2607.04178",
       "source": "arXiv",
-      "title": "Dynamic Interest Rate Discovery in DeFi: Reverse Kelly Automated Market Maker (rkAMM)",
+      "title": "Dynamic Interest Rate Discovery in Decentralized Finance: A Reverse Kelly Automated Market Maker for Risk-Adjusted Lending",
       "authors": [
         "Sai Srikanth Madugula",
         "Peplluis Esteva de la Rosa",
@@ -186,7 +186,7 @@
     {
       "id": "2606.26126",
       "source": "arXiv",
-      "title": "Multilateral Clearing on Invoice Graphs",
+      "title": "Multilateral Clearing on Invoice Graphs: Path Enabled Compensation Versus Cycle Restricted Netting",
       "authors": [
         "Sai Srikanth Madugula",
         "Peplluis Esteva de la Rosa",
@@ -232,7 +232,7 @@
     {
       "id": "preprints-2026-eth-loan-pricing",
       "source": "Preprints.org",
-      "title": "Explainable AI-Driven Dynamic Loan Pricing on Ethereum",
+      "title": "Explainable AI-Driven Dynamic Loan Pricing on Ethereum: Integration of SHAP-Interpretable Risk Models, Reverse Kelly AMM, and Blockchain Trust Mechanisms",
       "authors": [
         "Sai Srikanth Madugula",
         "Peplluis Esteva de la Rosa"
