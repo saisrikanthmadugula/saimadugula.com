@@ -1,6 +1,6 @@
 # saimadugula.com — Personal Website
 
-Minimalist, WCAG 2.2 AA/AAA accessible static personal website for **Sai Srikanth Madugula**, built for zero-cost hosting on **GitHub Pages** (`saisrikanthmadugula/saimadugula.com`) with custom domain DNS on **Hostinger**.
+Minimalist, WCAG 2.2 AA/AAA accessible static personal website for **Sai Srikanth Madugula**, built for hosting on **GitHub Pages** (`saisrikanthmadugula/saimadugula.com`) with custom domain DNS on **Hostinger**.
 
 ## Highlights
 - **Zero-framework static architecture:** Pure HTML5, CSS3, and ES6 JavaScript.
