@@ -8,7 +8,7 @@
     "OpenAlex"
   ],
   "orcid": "0000-0001-6479-8443",
-  "totalCitations": 8,
+  "totalCitations": 9,
   "citationSource": "OpenAlex (auto-updated weekly)",
   "papers": [
     {
@@ -87,7 +87,7 @@
         "pdf": "https://arxiv.org/pdf/2608.23060",
         "alphaXiv": "https://www.alphaxiv.org/abs/2608.23060"
       },
-      "citationCount": 0,
+      "citationCount": 1,
       "featured": false
     },
     {
