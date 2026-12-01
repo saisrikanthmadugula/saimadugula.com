@@ -184,7 +184,7 @@
       ],
       "summary": "Combines interpretable machine learning risk scoring with smart-contract pricing primitives on Ethereum to enable auditable, borrower-specific lending terms.",
       "links": {
-        "abstract": "https://scholar.google.com/citations?user=d7IeSFAAAAAJ&hl=en"
+        "abstract": "https://www.preprints.org/manuscript/202605.1749"
       },
       "citationCount": 0,
       "featured": false
@@ -207,30 +207,7 @@
       ],
       "summary": "Presents a leakage-free training and evaluation pipeline for decentralized credit default prediction using SHAP attribution for transparent, regulator-ready underwriting.",
       "links": {
-        "abstract": "https://scholar.google.com/citations?user=d7IeSFAAAAAJ&hl=en"
-      },
-      "citationCount": 0,
-      "featured": false
-    },
-    {
-      "id": "rs-2026-ifsca-itn",
-      "source": "Research Square",
-      "title": "Distributed Ledger Infrastructure for Fiat-Referenced Assets and Real-World Asset Tokenization in the International Financial Services Centre (IFSC): A Protocol Specification and Regulatory Compliance Architecture",
-      "authors": [
-        "Sai Srikanth Madugula",
-        "Peplluis Esteva de la Rosa"
-      ],
-      "date": "2026-02-10",
-      "venue": "Research Square",
-      "topic": "defi-rkamm",
-      "categories": [
-        "RWA Tokenization",
-        "ERC-3643",
-        "IFSCA / GIFT City"
-      ],
-      "summary": "Specifies the IFSCA Tokenization Network (ITN) for GIFT City, formalizing a 1:1 sovereign-debt-backed Twin-Rupee liquidity model, ERC-3643 identity-gated tokens, state channels, and HTLC atomic settlement compliant with IFSCA Payment Services Regulations.",
-      "links": {
-        "abstract": "https://www.researchsquare.com/"
+        "abstract": "https://www.preprints.org/manuscript/202606.0556"
       },
       "citationCount": 0,
       "featured": false
