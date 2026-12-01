@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 2,
+  "lastSynced": "2026-12-01",
+  "sources": [
+    "arXiv",
+    "alphaXiv",
+    "ORCID",
+    "OpenAlex"
+  ],
+  "orcid": "0000-0001-6479-8443",
+  "totalCitations": 0,
+  "citationSource": "OpenAlex (auto-updated weekly)",
+  "papers": [
+    {
+      "id": "2611.40989",
+      "source": "arXiv",
+      "title": "Temporal Graph Learning for Forecasting Invoice-Network Liquidity Exposure: An Explainable Machine Learning Framework Using Real-World SME Receivables",
+      "authors": [
+        "Sai Srikanth Madugula",
+        "Peplluis Esteva de la Rosa",
+        "Daya Shankar"
+      ],
+      "date": "2026-11-30",
+      "venue": "arXiv:2611.40989",
+      "topic": "trade-credit",
+      "categories": [
+        "cs.LG",
+        "cs.SI",
+        "cs.CE",
+        "q-fin.RM"
+      ],
+      "summary": "Tests whether directed relational features and temporal graph embeddings improve out-of-sample forecasts of contractual invoice issuance and maturity exposure across 749,952 SME invoices (EUR 99.7B). Reports a rigorous negative benchmark: rolling temporal graph embeddings did not outperform tabular XGBoost under time-purged evaluation.",
+      "note": "Liquidity exposure denotes contractual face-value and maturity schedules rather than cash receipts or default events.",
+      "links": {
+        "abstract": "https://arxiv.org/abs/2611.40989",
+        "pdf": "https://arxiv.org/pdf/2611.40989",
+        "alphaXiv": "https://www.alphaxiv.org/abs/2611.40989"
+      },
+      "citationCount": 0,
+      "featured": true
+    },
+    {
+      "id": "2611.28876",
+      "source": "arXiv",
+      "title": "Beyond Invoice Volumes: Temporal Network Structure, Maturity Concentration, and Systemic Liquidity Exposure in SME Trade-Credit Networks",
+      "authors": [
+        "Sai Srikanth Madugula",
+        "Peplluis Esteva de la Rosa",
+        "Daya Shankar"
+      ],
+      "date": "2026-11-18",
+      "venue": "arXiv:2611.28876 · Under Review (SN Computer Science)",
+      "topic": "trade-credit",
+      "categories": [
+        "cs.SI",
+        "cs.CE",
+        "q-fin.RM"
+      ],
+      "summary": "Examines how temporal topology and maturity concentration shape systemic liquidity exposure in real-world SME trade-credit networks, showing why aggregate invoice volumes alone miss structural risk clustering.",
+      "links": {
+        "abstract": "https://arxiv.org/abs/2611.28876",
+        "pdf": "https://arxiv.org/pdf/2611.28876",
+        "alphaXiv": "https://www.alphaxiv.org/abs/2611.28876"
+      },
+      "citationCount": 0,
+      "featured": true
+    },
+    {
+      "id": "2608.23060",
+      "source": "arXiv",
+      "title": "Atomic Common-Day Invoice Clearing under Causal Daily Scheduling",
+      "authors": [
+        "Sai Srikanth Madugula",
+        "Peplluis Esteva de la Rosa",
+        "Daya Shankar"
+      ],
+      "date": "2026-08-26",
+      "venue": "arXiv:2608.23060",
+      "topic": "trade-credit",
+      "categories": [
+        "cs.CE",
+        "q-fin.RM"
+      ],
+      "summary": "Formulates an atomic common-day clearing mechanism for multi-party invoice cycles under strict causal daily scheduling constraints, reducing working-capital lockup without look-ahead bias.",
+      "links": {
+        "abstract": "https://arxiv.org/abs/2608.23060",
+        "pdf": "https://arxiv.org/pdf/2608.23060",
+        "alphaXiv": "https://www.alphaxiv.org/abs/2608.23060"
+      },
+      "citationCount": 0,
+      "featured": false
+    },
+    {
+      "id": "2607.13998",
+      "source": "arXiv",
+      "title": "The Dynamic Verifiable Multi-Agent Human Agentic Loyalty Loop (DVM-HALL) and NHAS",
+      "authors": [
+        "Sai Srikanth Madugula",
+        "Peplluis Esteva de la Rosa"
+      ],
+      "date": "2026-07-18",
+      "venue": "arXiv:2607.13998",
+      "topic": "agentic-systems",
+      "categories": [
+        "cs.MA",
+        "cs.AI"
+      ],
+      "summary": "Introduces a verifiable multi-agent architecture for human-in-the-loop loyalty ecosystems, combining autonomous negotiation protocols with transparent reward settlement.",
+      "links": {
+        "abstract": "https://arxiv.org/abs/2607.13998",
+        "pdf": "https://arxiv.org/pdf/2607.13998",
+        "alphaXiv": "https://www.alphaxiv.org/abs/2607.13998",
+        "code": "https://github.com/saisrikanthmadugula/HALL-NHAS-Simulation"
+      },
+      "citationCount": 0,
+      "featured": true
+    },
+    {
+      "id": "2607.04178",
+      "source": "arXiv",
+      "title": "Dynamic Interest Rate Discovery in DeFi: Reverse Kelly Automated Market Maker (rkAMM)",
+      "authors": [
+        "Sai Srikanth Madugula",
+        "Peplluis Esteva de la Rosa",
+        "Daya Shankar"
+      ],
+      "date": "2026-07-07",
+      "venue": "arXiv:2607.04178",
+      "topic": "defi-rkamm",
+      "categories": [
+        "q-fin.RM",
+        "cs.CE"
+      ],
+      "summary": "Adapts the Kelly growth-optimal allocation principle into a borrower-level dynamic pricing surface for decentralized credit pools, tying interest premiums directly to predicted default probabilities and collateral ratios.",
+      "links": {
+        "abstract": "https://arxiv.org/abs/2607.04178",
+        "pdf": "https://arxiv.org/pdf/2607.04178",
+        "alphaXiv": "https://www.alphaxiv.org/abs/2607.04178",
+        "code": "https://github.com/saisrikanthmadugula/rkAMM-Simulation-Framework"
+      },
+      "citationCount": 0,
+      "featured": true
+    },
+    {
+      "id": "2606.26126",
+      "source": "arXiv",
+      "title": "Multilateral Clearing on Invoice Graphs",
+      "authors": [
+        "Sai Srikanth Madugula",
+        "Peplluis Esteva de la Rosa",
+        "Daya Shankar"
+      ],
+      "date": "2026-06-28",
+      "venue": "arXiv:2606.26126",
+      "topic": "trade-credit",
+      "categories": [
+        "cs.CE",
+        "cs.SI"
+      ],
+      "summary": "Analyzes multilateral debt netting across directed SME invoice graphs, quantifying liquidity release gains when interdependent obligations are cleared simultaneously.",
+      "links": {
+        "abstract": "https://arxiv.org/abs/2606.26126",
+        "pdf": "https://arxiv.org/pdf/2606.26126",
+        "alphaXiv": "https://www.alphaxiv.org/abs/2606.26126"
+      },
+      "citationCount": 0,
+      "featured": false
+    },
+    {
+      "id": "preprints-2026-eth-loan-pricing",
+      "source": "Preprints.org",
+      "title": "Explainable AI-Driven Dynamic Loan Pricing on Ethereum",
+      "authors": [
+        "Sai Srikanth Madugula",
+        "Peplluis Esteva de la Rosa"
+      ],
+      "date": "2026-05-15",
+      "venue": "Preprints.org",
+      "topic": "explainable-ai",
+      "categories": [
+        "Explainable AI",
+        "Ethereum",
+        "DeFi"
+      ],
+      "summary": "Combines interpretable machine learning risk scoring with smart-contract pricing primitives on Ethereum to enable auditable, borrower-specific lending terms.",
+      "links": {
+        "abstract": "https://scholar.google.com/citations?user=d7IeSFAAAAAJ&hl=en"
+      },
+      "citationCount": 0,
+      "featured": false
+    },
+    {
+      "id": "preprints-2026-shap-credit",
+      "source": "Preprints.org",
+      "title": "Data Leakage-Free Explainable AI for Decentralized Credit Scoring: A SHAP-Interpretable Approach to Default Prediction",
+      "authors": [
+        "Sai Srikanth Madugula",
+        "Peplluis Esteva de la Rosa"
+      ],
+      "date": "2026-04-10",
+      "venue": "Preprints.org",
+      "topic": "explainable-ai",
+      "categories": [
+        "Explainable AI",
+        "SHAP",
+        "Credit Scoring"
+      ],
+      "summary": "Presents a leakage-free training and evaluation pipeline for decentralized credit default prediction using SHAP attribution for transparent, regulator-ready underwriting.",
+      "links": {
+        "abstract": "https://scholar.google.com/citations?user=d7IeSFAAAAAJ&hl=en"
+      },
+      "citationCount": 0,
+      "featured": false
+    },
+    {
+      "id": "rs-2026-ifsca-itn",
+      "source": "Research Square",
+      "title": "Distributed Ledger Infrastructure for Fiat-Referenced Assets and Real-World Asset Tokenization in the International Financial Services Centre (IFSC): A Protocol Specification and Regulatory Compliance Architecture",
+      "authors": [
+        "Sai Srikanth Madugula",
+        "Peplluis Esteva de la Rosa"
+      ],
+      "date": "2026-02-10",
+      "venue": "Research Square",
+      "topic": "defi-rkamm",
+      "categories": [
+        "RWA Tokenization",
+        "ERC-3643",
+        "IFSCA / GIFT City"
+      ],
+      "summary": "Specifies the IFSCA Tokenization Network (ITN) for GIFT City, formalizing a 1:1 sovereign-debt-backed Twin-Rupee liquidity model, ERC-3643 identity-gated tokens, state channels, and HTLC atomic settlement compliant with IFSCA Payment Services Regulations.",
+      "links": {
+        "abstract": "https://www.researchsquare.com/"
+      },
+      "citationCount": 0,
+      "featured": false
+    },
+    {
+      "id": "rs-8135097",
+      "source": "Research Square",
+      "title": "A Multi-Agent AI-Blockchain Framework with Reverse Kelly AMM for Under-Collateralized Real-World Asset Lending",
+      "authors": [
+        "Sai Srikanth Madugula",
+        "Peplluis Esteva de la Rosa"
+      ],
+      "date": "2025-12-01",
+      "venue": "Research Square (rs-8135097)",
+      "topic": "defi-rkamm",
+      "categories": [
+        "Multi-Agent Systems",
+        "rkAMM",
+        "RWA Lending"
+      ],
+      "summary": "Integrates AI Risk Assessment Agents, Reverse Kelly AMM Pricing Agents, and Smart Contract Enforcement Agents. Across a 10,000-loan ablation study, the Reverse Kelly strategy achieved a 14.3% annualized growth rate with lower max drawdown (18.2%) and loss ratio (8.1%) than fixed and proportional baselines.",
+      "links": {
+        "abstract": "https://www.researchsquare.com/article/rs-8135097/v1",
+        "code": "https://github.com/saisrikanthmadugula/rkAMM-Simulation-Framework"
+      },
+      "citationCount": 0,
+      "featured": false
+    }
+  ]
+}

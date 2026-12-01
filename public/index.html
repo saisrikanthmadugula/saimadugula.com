@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sai Srikanth Madugula — Product Leadership &amp; AI Research</title>
+  <meta name="description" content="Official website of Sai Srikanth Madugula, Lead Product Owner at IWS India and PhD Researcher in Computer Science (AI/ML and Blockchain) at Woxsen University.">
+  <meta name="author" content="Sai Srikanth Madugula">
+  <meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://saimadugula.com/">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/sm-logo.png">
+  <link rel="llm-plugin" href="https://saimadugula.com/llms.txt">
+
+  <!-- Open Graph & Social -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sai Srikanth Madugula — Product Leadership &amp; AI Research">
+  <meta property="og:description" content="Product leadership and doctoral research in AI/ML, decentralized finance, explainable credit scoring, and temporal trade-credit networks.">
+  <meta property="og:url" content="https://saimadugula.com/">
+  <meta property="og:image" content="https://saimadugula.com/assets/sai-portrait.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@saismadugula">
+  <meta name="twitter:title" content="Sai Srikanth Madugula — Product Leadership &amp; AI Research">
+  <meta name="twitter:description" content="Lead Product Owner at IWS India and PhD Researcher in Computer Science at Woxsen University.">
+  <meta name="twitter:image" content="https://saimadugula.com/assets/sai-portrait.webp">
+
+  <!-- Typography (graceful fallback to system fonts if offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Prevent dark-mode flash before first paint -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (saved === 'dark' || (!saved && prefersDark)) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (_) {}
+    })();
+  </script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://saimadugula.com/#person",
+      "name": "Sai Srikanth Madugula",
+      "alternateName": "Sai Madugula",
+      "url": "https://saimadugula.com/",
+      "image": "https://saimadugula.com/assets/sai-portrait.webp",
+      "email": "mailto:hello@saimadugula.com",
+      "jobTitle": "Lead Product Owner & PhD Researcher in Computer Science",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Integrated Wireless Solutions India (IWS India)"
+      },
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Woxsen University"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Indian Institute of Technology Kharagpur"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "University of British Columbia"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Indian Institute of Management Ahmedabad"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Osmania University"
+        }
+      ],
+      "knowsAbout": [
+        "Product Management",
+        "Artificial Intelligence",
+        "Machine Learning",
+        "Blockchain",
+        "Decentralized Finance",
+        "Explainable AI",
+        "Temporal Graph Learning",
+        "SME Trade-Credit Networks",
+        "Reverse Kelly Automated Market Maker"
+      ],
+      "sameAs": [
+        "https://orcid.org/0000-0001-6479-8443",
+        "https://scholar.google.com/citations?user=d7IeSFAAAAAJ&hl=en",
+        "https://arxiv.org/a/madugula_s_1.html",
+        "https://www.alphaxiv.org/@sai-srikanth-madugula",
+        "https://github.com/saisrikanthmadugula",
+        "https://huggingface.co/madugula",
+        "https://ollama.com/madugula",
+        "https://linkedin.com/in/saisrikanthmadugula",
+        "https://x.com/saismadugula",
+        "https://cv.saimadugula.com/",
+        "https://blog.saimadugula.com/"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://saimadugula.com/#website",
+      "url": "https://saimadugula.com/",
+      "name": "Sai Srikanth Madugula",
+      "description": "Personal website of Sai Srikanth Madugula — Product Leadership and AI/ML & Blockchain Research.",
+      "publisher": {
+        "@id": "https://saimadugula.com/#person"
+      },
+      "inLanguage": [
+        "en",
+        "es",
+        "fr",
+        "de",
+        "zh",
+        "ja",
+        "ko",
+        "hi",
+        "te"
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skip_link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#about" aria-label="Sai Srikanth Madugula — Home">
+        <img class="brand-logo" src="assets/sm-logo.png" alt="" width="34" height="34">
+        <span>Sai Srikanth Madugula</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#about" data-i18n="nav_about">About</a>
+        <a href="#research" data-i18n="nav_research">Research</a>
+        <a href="#experience" data-i18n="nav_experience">Experience</a>
+        <a href="#education" data-i18n="nav_education">Education</a>
+        <a href="https://blog.saimadugula.com/" target="_blank" rel="noopener noreferrer" data-i18n="nav_writing">Blog</a>
+        <a href="https://cv.saimadugula.com/" target="_blank" rel="noopener noreferrer" data-i18n="nav_cv">CV</a>
+        <a href="#connect" data-i18n="nav_connect">Connect</a>
+      </nav>
+
+      <div class="header-controls">
+        <label class="sr-only" for="lang-select" data-i18n="lang_label">Select language</label>
+        <select id="lang-select" class="lang-select" aria-label="Select language" data-i18n-aria="lang_label">
+          <option value="en">EN · English</option>
+          <option value="es">ES · Español</option>
+          <option value="fr">FR · Français</option>
+          <option value="de">DE · Deutsch</option>
+          <option value="zh">ZH · 中文</option>
+          <option value="ja">JA · 日本語</option>
+          <option value="ko">KO · 한국어</option>
+          <option value="hi">HI · हिन्दी</option>
+          <option value="te">TE · తెలుగు</option>
+        </select>
+
+        <button id="theme-toggle" class="icon-btn" type="button" aria-pressed="false" aria-label="Toggle dark mode" data-i18n-aria="theme_label">
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+
+        <button id="menu-toggle" class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle navigation menu" data-i18n-aria="menu_label">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation">
+      <a href="#about" data-i18n="nav_about">About</a>
+      <a href="#research" data-i18n="nav_research">Research</a>
+      <a href="#experience" data-i18n="nav_experience">Experience</a>
+      <a href="#education" data-i18n="nav_education">Education</a>
+      <a href="https://blog.saimadugula.com/" target="_blank" rel="noopener noreferrer" data-i18n="nav_writing">Blog</a>
+      <a href="https://cv.saimadugula.com/" target="_blank" rel="noopener noreferrer" data-i18n="nav_cv">CV</a>
+      <a href="#connect" data-i18n="nav_connect">Connect</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section id="about" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="kicker" data-i18n="hero_eyebrow">Product Leadership · AI/ML &amp; Blockchain Research</p>
+          <h1>Sai Srikanth Madugula</h1>
+          <p class="hero-role" data-i18n="hero_role">Lead Product Owner at IWS India &amp; PhD Scholar in Computer Science at Woxsen University.</p>
+          <p class="hero-bio" data-i18n="hero_bio">I lead global web product teams while researching decentralized finance, explainable machine learning, and temporal trade-credit networks. Alumnus of IIM Ahmedabad, UBC Sauder, and Osmania University, currently completing an executive program in AI product systems at IIT Kharagpur.</p>
+
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#research" data-i18n="cta_research">Read Research</a>
+            <a class="btn btn-secondary" href="https://cv.saimadugula.com/" target="_blank" rel="noopener noreferrer"><span data-i18n="cta_cv">Interactive CV</span> <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-secondary" href="assets/Sai_Srikanth_Madugula_CV.pdf" download><span data-i18n="cta_pdf">Download CV (PDF)</span></a>
+            <a class="btn btn-secondary" href="https://blog.saimadugula.com/" target="_blank" rel="noopener noreferrer"><span data-i18n="cta_blog">Read Blog</span> <span aria-hidden="true">↗</span></a>
+          </div>
+
+          <ul class="credential-strip" aria-label="Academic institutions">
+            <li data-i18n="cred_woxsen">Woxsen University · PhD CSE</li>
+            <li data-i18n="cred_iitkgp">IIT Kharagpur · AI Products EPGC</li>
+            <li data-i18n="cred_iima">IIM Ahmedabad · MBA</li>
+            <li data-i18n="cred_ubc">UBC Sauder · Accounting</li>
+          </ul>
+        </div>
+
+        <figure class="portrait-card">
+          <img src="assets/sai-portrait.webp" alt="Portrait of Sai Srikanth Madugula" data-i18n-alt="portrait_alt" width="896" height="1067" fetchpriority="high">
+        </figure>
+      </div>
+    </section>
+
+    <!-- Verified Academic, Engineering & Social Profiles -->
+    <section class="profiles-section" aria-labelledby="profiles-title">
+      <div class="container">
+        <p id="profiles-title" class="profiles-label" data-i18n="profiles_heading">Research, Code &amp; Profiles</p>
+        <div class="profile-grid">
+          <a class="profile-pill" href="https://arxiv.org/a/madugula_s_1.html" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+            <span>arXiv</span>
+          </a>
+          <a class="profile-pill" href="https://www.alphaxiv.org/@sai-srikanth-madugula" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M9 15l6-6M9 9l6 6"></path></svg>
+            <span>alphaXiv</span>
+          </a>
+          <a class="profile-pill" href="https://scholar.google.com/citations?user=d7IeSFAAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+            <span>Google Scholar</span>
+          </a>
+          <a class="profile-pill" href="https://orcid.org/0000-0001-6479-8443" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M8 11v5M8 8h.01M12 16v-5h2a2.5 2.5 0 0 1 0 5h-2z"></path></svg>
+            <span>ORCID</span>
+          </a>
+          <a class="profile-pill" href="https://github.com/saisrikanthmadugula" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+            <span>GitHub</span>
+          </a>
+          <a class="profile-pill" href="https://huggingface.co/madugula" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M9 10h.01M15 10h.01M8 14s1.5 2 4 2 4-2 4-2"></path></svg>
+            <span>Hugging Face</span>
+          </a>
+          <a class="profile-pill" href="https://ollama.com/madugula" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"></rect><path d="M9 9h6v6H9z"></path></svg>
+            <span>Ollama</span>
+          </a>
+          <a class="profile-pill" href="https://linkedin.com/in/saisrikanthmadugula" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+            <span>LinkedIn</span>
+          </a>
+          <a class="profile-pill" href="https://x.com/saismadugula" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20"></path></svg>
+            <span>X</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research Section -->
+    <section id="research" class="section" aria-labelledby="research-title">
+      <div class="container">
+        <div class="section-header">
+          <p class="kicker" data-i18n="research_kicker">Publications &amp; Preprints</p>
+          <h2 id="research-title" data-i18n="research_heading">Research</h2>
+          <p class="section-intro" data-i18n="research_intro">Peer-reviewed submissions and open preprints in temporal graph learning, SME trade-credit networks, Reverse Kelly AMM pricing, explainable credit scoring, and multi-agent protocols. Paper titles remain in English for accurate citation.</p>
+        </div>
+
+        <div class="metrics-grid" aria-label="Research summary">
+          <div class="metric-card">
+            <div id="metric-papers-val" class="metric-value">10</div>
+            <div class="metric-label" data-i18n="metric_papers">Publications &amp; Preprints</div>
+          </div>
+          <div class="metric-card">
+            <div id="metric-arxiv-val" class="metric-value">6</div>
+            <div class="metric-label" data-i18n="metric_arxiv">arXiv Preprints</div>
+          </div>
+          <div class="metric-card">
+            <div id="metric-citations-val" class="metric-value">Live</div>
+            <div class="metric-label" data-i18n="metric_citations">OpenAlex Citations</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value">4</div>
+            <div class="metric-label" data-i18n="metric_code">Open-Source Artifacts</div>
+          </div>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter publications by topic">
+          <button class="filter-btn" type="button" data-filter="all" aria-pressed="true" data-i18n="filter_all">All</button>
+          <button class="filter-btn" type="button" data-filter="trade-credit" aria-pressed="false" data-i18n="filter_trade">Trade-Credit Networks</button>
+          <button class="filter-btn" type="button" data-filter="defi-rkamm" aria-pressed="false" data-i18n="filter_defi">DeFi &amp; rkAMM</button>
+          <button class="filter-btn" type="button" data-filter="explainable-ai" aria-pressed="false" data-i18n="filter_xai">Explainable AI</button>
+          <button class="filter-btn" type="button" data-filter="agentic-systems" aria-pressed="false" data-i18n="filter_agents">Agentic Systems</button>
+        </div>
+
+        <div id="publications-list" class="pub-list" aria-live="polite">
+          <article class="pub-card" data-topic="trade-credit">
+            <div class="pub-meta-row">
+              <span class="pub-venue">arXiv:2611.40989</span>
+              <span class="pub-date">Nov 2026</span>
+            </div>
+            <h3 class="pub-title" lang="en">Temporal Graph Learning for Forecasting Invoice-Network Liquidity Exposure: An Explainable Machine Learning Framework Using Real-World SME Receivables</h3>
+            <p class="pub-authors">Sai Srikanth Madugula, Peplluis Esteva de la Rosa, Daya Shankar</p>
+            <p class="pub-summary" lang="en">Tests whether directed relational features and temporal graph embeddings improve out-of-sample forecasts of contractual invoice issuance and maturity exposure across 749,952 SME invoices (EUR 99.7B). Reports a rigorous negative benchmark: rolling temporal graph embeddings did not outperform tabular XGBoost under time-purged evaluation.</p>
+            <p class="pub-note" lang="en">Liquidity exposure denotes contractual face-value and maturity schedules rather than cash receipts or default events.</p>
+            <div class="pub-actions">
+              <a class="chip-link" href="https://arxiv.org/abs/2611.40989" target="_blank" rel="noopener noreferrer">Abstract ↗</a>
+              <a class="chip-link" href="https://arxiv.org/pdf/2611.40989" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+              <a class="chip-link" href="https://www.alphaxiv.org/abs/2611.40989" target="_blank" rel="noopener noreferrer">alphaXiv ↗</a>
+            </div>
+          </article>
+          <article class="pub-card" data-topic="trade-credit">
+            <div class="pub-meta-row">
+              <span class="pub-venue">arXiv:2611.28876 · Under Review (SN Computer Science)</span>
+              <span class="pub-date">Nov 2026</span>
+            </div>
+            <h3 class="pub-title" lang="en">Beyond Invoice Volumes: Temporal Network Structure, Maturity Concentration, and Systemic Liquidity Exposure in SME Trade-Credit Networks</h3>
+            <p class="pub-authors">Sai Srikanth Madugula, Peplluis Esteva de la Rosa, Daya Shankar</p>
+            <p class="pub-summary" lang="en">Examines how temporal topology and maturity concentration shape systemic liquidity exposure in real-world SME trade-credit networks, showing why aggregate invoice volumes alone miss structural risk clustering.</p>
+            <div class="pub-actions">
+              <a class="chip-link" href="https://arxiv.org/abs/2611.28876" target="_blank" rel="noopener noreferrer">Abstract ↗</a>
+              <a class="chip-link" href="https://arxiv.org/pdf/2611.28876" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+              <a class="chip-link" href="https://www.alphaxiv.org/abs/2611.28876" target="_blank" rel="noopener noreferrer">alphaXiv ↗</a>
+            </div>
+          </article>
+          <article class="pub-card" data-topic="trade-credit">
+            <div class="pub-meta-row">
+              <span class="pub-venue">arXiv:2608.23060</span>
+              <span class="pub-date">Aug 2026</span>
+            </div>
+            <h3 class="pub-title" lang="en">Atomic Common-Day Invoice Clearing under Causal Daily Scheduling</h3>
+            <p class="pub-authors">Sai Srikanth Madugula, Peplluis Esteva de la Rosa, Daya Shankar</p>
+            <p class="pub-summary" lang="en">Formulates an atomic common-day clearing mechanism for multi-party invoice cycles under strict causal daily scheduling constraints, reducing working-capital lockup without look-ahead bias.</p>
+            <div class="pub-actions">
+              <a class="chip-link" href="https://arxiv.org/abs/2608.23060" target="_blank" rel="noopener noreferrer">Abstract ↗</a>
+              <a class="chip-link" href="https://arxiv.org/pdf/2608.23060" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+              <a class="chip-link" href="https://www.alphaxiv.org/abs/2608.23060" target="_blank" rel="noopener noreferrer">alphaXiv ↗</a>
+            </div>
+          </article>
+          <article class="pub-card" data-topic="agentic-systems">
+            <div class="pub-meta-row">
+              <span class="pub-venue">arXiv:2607.13998</span>
+              <span class="pub-date">Jul 2026</span>
+            </div>
+            <h3 class="pub-title" lang="en">The Dynamic Verifiable Multi-Agent Human Agentic Loyalty Loop (DVM-HALL) and NHAS</h3>
+            <p class="pub-authors">Sai Srikanth Madugula, Peplluis Esteva de la Rosa</p>
+            <p class="pub-summary" lang="en">Introduces a verifiable multi-agent architecture for human-in-the-loop loyalty ecosystems, combining autonomous negotiation protocols with transparent reward settlement.</p>
+            <div class="pub-actions">
+              <a class="chip-link" href="https://arxiv.org/abs/2607.13998" target="_blank" rel="noopener noreferrer">Abstract ↗</a>
+              <a class="chip-link" href="https://arxiv.org/pdf/2607.13998" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+              <a class="chip-link" href="https://www.alphaxiv.org/abs/2607.13998" target="_blank" rel="noopener noreferrer">alphaXiv ↗</a>
+              <a class="chip-link" href="https://github.com/saisrikanthmadugula/HALL-NHAS-Simulation" target="_blank" rel="noopener noreferrer">Code ↗</a>
+            </div>
+          </article>
+          <article class="pub-card" data-topic="defi-rkamm">
+            <div class="pub-meta-row">
+              <span class="pub-venue">arXiv:2607.04178</span>
+              <span class="pub-date">Jul 2026</span>
+            </div>
+            <h3 class="pub-title" lang="en">Dynamic Interest Rate Discovery in DeFi: Reverse Kelly Automated Market Maker (rkAMM)</h3>
+            <p class="pub-authors">Sai Srikanth Madugula, Peplluis Esteva de la Rosa, Daya Shankar</p>
+            <p class="pub-summary" lang="en">Adapts the Kelly growth-optimal allocation principle into a borrower-level dynamic pricing surface for decentralized credit pools, tying interest premiums directly to predicted default probabilities and collateral ratios.</p>
+            <div class="pub-actions">
+              <a class="chip-link" href="https://arxiv.org/abs/2607.04178" target="_blank" rel="noopener noreferrer">Abstract ↗</a>
+              <a class="chip-link" href="https://arxiv.org/pdf/2607.04178" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+              <a class="chip-link" href="https://www.alphaxiv.org/abs/2607.04178" target="_blank" rel="noopener noreferrer">alphaXiv ↗</a>
+              <a class="chip-link" href="https://github.com/saisrikanthmadugula/rkAMM-Simulation-Framework" target="_blank" rel="noopener noreferrer">Code ↗</a>
+            </div>
+          </article>
+          <article class="pub-card" data-topic="trade-credit">
+            <div class="pub-meta-row">
+              <span class="pub-venue">arXiv:2606.26126</span>
+              <span class="pub-date">Jun 2026</span>
+            </div>
+            <h3 class="pub-title" lang="en">Multilateral Clearing on Invoice Graphs</h3>
+            <p class="pub-authors">Sai Srikanth Madugula, Peplluis Esteva de la Rosa, Daya Shankar</p>
+            <p class="pub-summary" lang="en">Analyzes multilateral debt netting across directed SME invoice graphs, quantifying liquidity release gains when interdependent obligations are cleared simultaneously.</p>
+            <div class="pub-actions">
+              <a class="chip-link" href="https://arxiv.org/abs/2606.26126" target="_blank" rel="noopener noreferrer">Abstract ↗</a>
+              <a class="chip-link" href="https://arxiv.org/pdf/2606.26126" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+              <a class="chip-link" href="https://www.alphaxiv.org/abs/2606.26126" target="_blank" rel="noopener noreferrer">alphaXiv ↗</a>
+            </div>
+          </article>
+          <article class="pub-card" data-topic="explainable-ai">
+            <div class="pub-meta-row">
+              <span class="pub-venue">Preprints.org</span>
+              <span class="pub-date">May 2026</span>
+            </div>
+            <h3 class="pub-title" lang="en">Explainable AI-Driven Dynamic Loan Pricing on Ethereum</h3>
+            <p class="pub-authors">Sai Srikanth Madugula, Peplluis Esteva de la Rosa</p>
+            <p class="pub-summary" lang="en">Combines interpretable machine learning risk scoring with smart-contract pricing primitives on Ethereum to enable auditable, borrower-specific lending terms.</p>
+            <div class="pub-actions">
+              <a class="chip-link" href="https://scholar.google.com/citations?user=d7IeSFAAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Abstract ↗</a>
+            </div>
+          </article>
+          <article class="pub-card" data-topic="explainable-ai">
+            <div class="pub-meta-row">
+              <span class="pub-venue">Preprints.org</span>
+              <span class="pub-date">Apr 2026</span>
+            </div>
+            <h3 class="pub-title" lang="en">Data Leakage-Free Explainable AI for Decentralized Credit Scoring: A SHAP-Interpretable Approach to Default Prediction</h3>
+            <p class="pub-authors">Sai Srikanth Madugula, Peplluis Esteva de la Rosa</p>
+            <p class="pub-summary" lang="en">Presents a leakage-free training and evaluation pipeline for decentralized credit default prediction using SHAP attribution for transparent, regulator-ready underwriting.</p>
+            <div class="pub-actions">
+              <a class="chip-link" href="https://scholar.google.com/citations?user=d7IeSFAAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Abstract ↗</a>
+            </div>
+          </article>
+          <article class="pub-card" data-topic="defi-rkamm">
+            <div class="pub-meta-row">
+              <span class="pub-venue">Research Square</span>
+              <span class="pub-date">Feb 2026</span>
+            </div>
+            <h3 class="pub-title" lang="en">Distributed Ledger Infrastructure for Fiat-Referenced Assets and Real-World Asset Tokenization in the International Financial Services Centre (IFSC): A Protocol Specification and Regulatory Compliance Architecture</h3>
+            <p class="pub-authors">Sai Srikanth Madugula, Peplluis Esteva de la Rosa</p>
+            <p class="pub-summary" lang="en">Specifies the IFSCA Tokenization Network (ITN) for GIFT City, formalizing a 1:1 sovereign-debt-backed Twin-Rupee liquidity model, ERC-3643 identity-gated tokens, state channels, and HTLC atomic settlement compliant with IFSCA Payment Services Regulations.</p>
+            <div class="pub-actions">
+              <a class="chip-link" href="https://www.researchsquare.com/" target="_blank" rel="noopener noreferrer">Abstract ↗</a>
+            </div>
+          </article>
+          <article class="pub-card" data-topic="defi-rkamm">
+            <div class="pub-meta-row">
+              <span class="pub-venue">Research Square (rs-8135097)</span>
+              <span class="pub-date">Dec 2025</span>
+            </div>
+            <h3 class="pub-title" lang="en">A Multi-Agent AI-Blockchain Framework with Reverse Kelly AMM for Under-Collateralized Real-World Asset Lending</h3>
+            <p class="pub-authors">Sai Srikanth Madugula, Peplluis Esteva de la Rosa</p>
+            <p class="pub-summary" lang="en">Integrates AI Risk Assessment Agents, Reverse Kelly AMM Pricing Agents, and Smart Contract Enforcement Agents. Across a 10,000-loan ablation study, the Reverse Kelly strategy achieved a 14.3% annualized growth rate with lower max drawdown (18.2%) and loss ratio (8.1%) than fixed and proportional baselines.</p>
+            <div class="pub-actions">
+              <a class="chip-link" href="https://www.researchsquare.com/article/rs-8135097/v1" target="_blank" rel="noopener noreferrer">Abstract ↗</a>
+              <a class="chip-link" href="https://github.com/saisrikanthmadugula/rkAMM-Simulation-Framework" target="_blank" rel="noopener noreferrer">Code ↗</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="sync-footnote">
+          <span data-i18n="sync_note">Automatically synced from arXiv, alphaXiv, ORCID, and OpenAlex.</span>
+          <span id="sync-date" aria-label="Last sync date">2026-12-01</span>
+          <span class="sync-brand-badges">
+            <a href="https://arxiv.org/a/madugula_s_1.html" target="_blank" rel="noopener noreferrer" aria-label="arXiv author profile">
+              <img src="assets/arxiv-logo.jpg" alt="arXiv" width="54" height="20" loading="lazy">
+            </a>
+            <a href="https://www.alphaxiv.org/@sai-srikanth-madugula" target="_blank" rel="noopener noreferrer" aria-label="alphaXiv author profile">
+              <img src="assets/alphaxiv-logo.png" alt="alphaXiv" width="20" height="20" loading="lazy">
+            </a>
+          </span>
+        </div>
+
+        <!-- Open-Source Code & Models -->
+        <h3 class="sub-heading" data-i18n="artifacts_heading">Open-Source Code &amp; Models</h3>
+        <div class="card-grid-2">
+          <article class="artifact-card">
+            <div>
+              <span class="card-tag">GitHub</span>
+              <h3 lang="en">rkAMM-Simulation-Framework</h3>
+              <p data-i18n="art_rkamm_desc">Simulation framework for Reverse Kelly Automated Market Maker pricing in under-collateralized real-world asset lending.</p>
+            </div>
+            <div>
+              <a class="chip-link" href="https://github.com/saisrikanthmadugula/rkAMM-Simulation-Framework" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            </div>
+          </article>
+
+          <article class="artifact-card">
+            <div>
+              <span class="card-tag">GitHub</span>
+              <h3 lang="en">HALL-NHAS-Simulation</h3>
+              <p data-i18n="art_hall_desc">Multi-agent simulation suite for verifiable human-agentic loyalty loops and negotiation protocols.</p>
+            </div>
+            <div>
+              <a class="chip-link" href="https://github.com/saisrikanthmadugula/HALL-NHAS-Simulation" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            </div>
+          </article>
+
+          <article class="artifact-card">
+            <div>
+              <span class="card-tag">Hugging Face</span>
+              <h3 lang="en">madugula/finbert-sme-risk</h3>
+              <p data-i18n="art_hf_desc">Domain-adapted FinBERT model and datasets for SME credit risk analysis on Hugging Face.</p>
+            </div>
+            <div>
+              <a class="chip-link" href="https://huggingface.co/madugula" target="_blank" rel="noopener noreferrer">Hugging Face ↗</a>
+            </div>
+          </article>
+
+          <article class="artifact-card">
+            <div>
+              <span class="card-tag">Ollama</span>
+              <h3 lang="en">ollama.com/madugula</h3>
+              <p data-i18n="art_ollama_desc">Local small language model (SLM) configurations and edge-inference workflows on Ollama.</p>
+            </div>
+            <div>
+              <a class="chip-link" href="https://ollama.com/madugula" target="_blank" rel="noopener noreferrer">Ollama ↗</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section" aria-labelledby="experience-title">
+      <div class="container">
+        <div class="section-header">
+          <p class="kicker" data-i18n="exp_kicker">Career</p>
+          <h2 id="experience-title" data-i18n="exp_heading">Product Leadership &amp; Experience</h2>
+          <p class="section-intro" data-i18n="exp_intro">Over 14 years across product leadership, software engineering, and university teaching, turning complex systems into reliable products.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-top">
+              <h3 data-i18n="exp_1_role">Lead Product Owner</h3>
+              <span class="timeline-dates" data-i18n="exp_1_dates">Oct 2024 – Present</span>
+            </div>
+            <p class="timeline-org" data-i18n="exp_1_org">Integrated Wireless Solutions India (IWS India) · Client: Collinson Group</p>
+            <ul class="timeline-bullets">
+              <li data-i18n="exp_1_b1">Lead Sitecore and Contentful web delivery teams supporting Priority Pass, LoungeKey, and Mastercard Airport Experiences (MCAE).</li>
+              <li data-i18n="exp_1_b2">Led the migration of 650+ microsite deals from Sitecore CMS to Contentful CMS.</li>
+              <li data-i18n="exp_1_b3">Earned the Contentful Certified Content Manager credential (96% score) and facilitate Agile ceremonies across engineering and content teams.</li>
+            </ul>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-top">
+              <h3 data-i18n="exp_2_role">Product Manager</h3>
+              <span class="timeline-dates" data-i18n="exp_2_dates">Jul 2023 – Sep 2024</span>
+            </div>
+            <p class="timeline-org" data-i18n="exp_2_org">Vinove Software · Product Owner &amp; Lead UX Designer for Rentr (UK)</p>
+            <ul class="timeline-bullets">
+              <li data-i18n="exp_2_b1">Directed product roadmaps and feature delivery aligned with revenue growth and customer acquisition.</li>
+              <li data-i18n="exp_2_b2">Spearheaded the Rentr mobile application in the UK (Jul 2023 – Jan 2024), translating business strategy into user-focused product workflows.</li>
+            </ul>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-top">
+              <h3 data-i18n="exp_3_role">Project Manager</h3>
+              <span class="timeline-dates" data-i18n="exp_3_dates">Feb 2022 – Jul 2023</span>
+            </div>
+            <p class="timeline-org" data-i18n="exp_3_org">Mantra Technologies</p>
+            <ul class="timeline-bullets">
+              <li data-i18n="exp_3_b1">Owned product vision, backlog prioritization, and roadmap execution for the HR Suite SaaS platform.</li>
+              <li data-i18n="exp_3_b2">Partnered with UX/UI designers and engineering teams to ship intuitive workflows while proactively managing delivery risk.</li>
+            </ul>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-top">
+              <h3 data-i18n="exp_4_role">Assistant Professor (Technology &amp; Finance)</h3>
+              <span class="timeline-dates" data-i18n="exp_4_dates">Jul 2017 – Dec 2019</span>
+            </div>
+            <p class="timeline-org" data-i18n="exp_4_org">Samskruti College of Engineering and Technology</p>
+            <ul class="timeline-bullets">
+              <li data-i18n="exp_4_b1">Taught technology and finance courses in the Department of Business Administration; awarded 'Professor of the Month'.</li>
+            </ul>
+          </article>
+        </div>
+
+        <p class="section-more">
+          <a href="https://cv.saimadugula.com/" target="_blank" rel="noopener noreferrer"><span data-i18n="exp_full_cv">View complete work history on cv.saimadugula.com</span> <span aria-hidden="true">↗</span></a>
+        </p>
+      </div>
+    </section>
+
+    <!-- Education & Awards Section -->
+    <section id="education" class="section" aria-labelledby="education-title">
+      <div class="container">
+        <div class="section-header">
+          <p class="kicker" data-i18n="edu_kicker">Academic Background</p>
+          <h2 id="education-title" data-i18n="edu_heading">Education &amp; Recognition</h2>
+        </div>
+
+        <div class="edu-list">
+          <article class="edu-card">
+            <h3 data-i18n="edu_1_deg">PhD in Computer Science and Engineering (AI/ML &amp; Blockchain)</h3>
+            <p class="edu-meta" data-i18n="edu_1_meta">Woxsen University · 2023 – 2027 · GPA 4.0</p>
+          </article>
+
+          <article class="edu-card">
+            <h3 data-i18n="edu_2_deg">Executive Post Graduate Certificate (EPGC): Building AI Products, Systems and Services</h3>
+            <p class="edu-meta" data-i18n="edu_2_meta">Indian Institute of Technology (IIT) Kharagpur · 2026 – 2027</p>
+          </article>
+
+          <article class="edu-card">
+            <h3 data-i18n="edu_3_deg">Post-Graduate Diploma in Accounting</h3>
+            <p class="edu-meta" data-i18n="edu_3_meta">University of British Columbia (UBC Sauder School of Business) · 2014 – 2016</p>
+          </article>
+
+          <article class="edu-card">
+            <h3 data-i18n="edu_4_deg">MBA (PGDM), Business Administration</h3>
+            <p class="edu-meta" data-i18n="edu_4_meta">Indian Institute of Management, Ahmedabad (IIM-A) · 2011 – 2013</p>
+          </article>
+
+          <article class="edu-card">
+            <h3 data-i18n="edu_5_deg">B.E., Electronics and Communication Engineering (ECE)</h3>
+            <p class="edu-meta" data-i18n="edu_5_meta">Osmania University · 2004 – 2008</p>
+          </article>
+        </div>
+
+        <h3 class="sub-heading" data-i18n="awards_heading">Certifications &amp; Awards</h3>
+        <div class="awards-grid">
+          <article class="edu-card">
+            <h3>
+              <a href="https://www.credly.com/badges/b4eb7fbb-d7fa-414a-93e0-cf48f11b8917/public_url" target="_blank" rel="noopener noreferrer" data-i18n="award_1_title">Contentful Certified Content Manager</a>
+            </h3>
+            <p class="edu-meta" data-i18n="award_1_desc">Contentful · Dec 2025 · Score: 96% · Verified on Credly</p>
+          </article>
+
+          <article class="edu-card">
+            <h3>
+              <a href="https://ucptl.com/2015/04/" target="_blank" rel="noopener noreferrer" data-i18n="award_2_title">1st Place Winner, 'Fortress Challenge' Hedge Fund Trading Competition</a>
+            </h3>
+            <p class="edu-meta" data-i18n="award_2_desc">Upgrade Capital · Apr 2015 · Ranked 1st among 1,550 students across North America ($4,000 prize)</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Writing Section -->
+    <section id="writing" class="section" aria-labelledby="writing-title">
+      <div class="container">
+        <div class="section-header">
+          <p class="kicker" data-i18n="writing_kicker">Essays</p>
+          <h2 id="writing-title" data-i18n="writing_heading">Selected Writing</h2>
+          <p class="section-intro" data-i18n="writing_intro">Long-form essays on autonomous agents, local intelligence, and minimalist AI architecture published on blog.saimadugula.com.</p>
+        </div>
+
+        <div class="essay-grid">
+          <article class="essay-card">
+            <div>
+              <span class="card-tag">Feb 2026</span>
+              <h3 lang="en"><a href="https://blog.saimadugula.com/posts/steinberger-openai-openclaw.html" target="_blank" rel="noopener noreferrer">The Agentic Shift: Peter Steinberger Joins OpenAI to Scale OpenClaw</a></h3>
+              <p data-i18n="essay_1_desc">Why OpenAI backing the OpenClaw foundation marks a turning point for open-source autonomous agent orchestration.</p>
+            </div>
+          </article>
+
+          <article class="essay-card">
+            <div>
+              <span class="card-tag">Feb 2026</span>
+              <h3 lang="en"><a href="https://blog.saimadugula.com/posts/microgpt-black-box.html" target="_blank" rel="noopener noreferrer">Atomic Intelligence: How Karpathy’s 243-Line MicroGPT Dismantles the LLM Black Box</a></h3>
+              <p data-i18n="essay_2_desc">A technical look at Andrej Karpathy's 243-line pure Python GPT implementation and what it means for transparent edge AI.</p>
+            </div>
+          </article>
+
+          <article class="essay-card">
+            <div>
+              <span class="card-tag">Feb 2026</span>
+              <h3 lang="en"><a href="https://blog.saimadugula.com/posts/orchestrating-future-openclaw.html" target="_blank" rel="noopener noreferrer">Orchestrating the Future: How OpenClaw Empowers the Solo Founder to Rival Giants</a></h3>
+              <p data-i18n="essay_3_desc">How agentic frameworks allow a solo builder to coordinate specialized digital workflows at scale.</p>
+            </div>
+          </article>
+        </div>
+
+        <p class="section-more">
+          <a href="https://blog.saimadugula.com/" target="_blank" rel="noopener noreferrer"><span data-i18n="writing_cta">Read all essays on blog.saimadugula.com</span> <span aria-hidden="true">↗</span></a>
+        </p>
+      </div>
+    </section>
+
+    <!-- Connect Section -->
+    <section id="connect" class="section" aria-labelledby="connect-title">
+      <div class="container">
+        <div class="connect-box">
+          <p class="kicker" data-i18n="connect_kicker">Contact</p>
+          <h2 id="connect-title" data-i18n="connect_heading">Connect</h2>
+          <p class="section-intro" data-i18n="connect_intro">Reach out by email or follow my research and product notes across these platforms.</p>
+
+          <div class="email-row">
+            <a class="email-link" href="mailto:hello@saimadugula.com">hello@saimadugula.com</a>
+            <button id="copy-email-btn" class="btn btn-secondary" type="button" data-i18n="copy_email">Copy email</button>
+            <span id="copy-status" class="sr-only" role="status" aria-live="polite"></span>
+          </div>
+
+          <div class="profile-grid">
+            <a class="profile-pill" href="https://linkedin.com/in/saisrikanthmadugula" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <a class="profile-pill" href="https://x.com/saismadugula" target="_blank" rel="noopener noreferrer">X ↗</a>
+            <a class="profile-pill" href="https://arxiv.org/a/madugula_s_1.html" target="_blank" rel="noopener noreferrer">arXiv ↗</a>
+            <a class="profile-pill" href="https://www.alphaxiv.org/@sai-srikanth-madugula" target="_blank" rel="noopener noreferrer">alphaXiv ↗</a>
+            <a class="profile-pill" href="https://scholar.google.com/citations?user=d7IeSFAAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar ↗</a>
+            <a class="profile-pill" href="https://orcid.org/0000-0001-6479-8443" target="_blank" rel="noopener noreferrer">ORCID ↗</a>
+            <a class="profile-pill" href="https://github.com/saisrikanthmadugula" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a class="profile-pill" href="https://huggingface.co/madugula" target="_blank" rel="noopener noreferrer">Hugging Face ↗</a>
+            <a class="profile-pill" href="https://ollama.com/madugula" target="_blank" rel="noopener noreferrer">Ollama ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p style="margin:0;">© 2026 <span data-i18n="footer_rights">Sai Srikanth Madugula · Hyderabad, India</span></p>
+      <div class="footer-links">
+        <a href="https://cv.saimadugula.com/" target="_blank" rel="noopener noreferrer" data-i18n="footer_cv">Interactive CV</a>
+        <a href="https://blog.saimadugula.com/" target="_blank" rel="noopener noreferrer" data-i18n="footer_blog">Blog</a>
+        <a href="llms.txt" data-i18n="footer_llms">llms.txt</a>
+        <a href="sitemap.xml" data-i18n="footer_sitemap">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

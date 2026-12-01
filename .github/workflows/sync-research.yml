@@ -1,0 +1,43 @@
+name: Sync Research Publications
+
+on:
+  schedule:
+    - cron: '0 2 * * 0'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-research
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run research sync script (arXiv + alphaXiv + ORCID + OpenAlex)
+        run: python3 scripts/sync_research.py
+
+      - name: Validate updated JSON
+        run: python3 -m json.tool public/data/publications.json > /dev/null
+
+      - name: Commit and push updates to main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet public/data/publications.json public/llms.txt public/sitemap.xml; then
+            echo "No new publications or citation changes detected."
+          else
+            git add public/data/publications.json public/llms.txt public/sitemap.xml
+            git commit -m "chore(research): auto-sync publications and citations"
+            git push origin HEAD:main
+          fi

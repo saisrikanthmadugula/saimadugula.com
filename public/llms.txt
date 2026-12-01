@@ -1,0 +1,43 @@
+# Sai Srikanth Madugula
+
+> Lead Product Owner at IWS India (client: Collinson Group — Priority Pass, LoungeKey, MCAE) and PhD Scholar in Computer Science and Engineering (AI/ML & Blockchain) at Woxsen University.
+
+## Primary Links
+- Website: https://saimadugula.com/
+- Interactive CV: https://cv.saimadugula.com/
+- Blog: https://blog.saimadugula.com/
+- Email: hello@saimadugula.com
+- ORCID: https://orcid.org/0000-0001-6479-8443
+- Google Scholar: https://scholar.google.com/citations?user=d7IeSFAAAAAJ&hl=en
+- arXiv Author Profile: https://arxiv.org/a/madugula_s_1.html
+- alphaXiv Profile: https://www.alphaxiv.org/@sai-srikanth-madugula
+- GitHub: https://github.com/saisrikanthmadugula
+- Hugging Face: https://huggingface.co/madugula
+- Ollama: https://ollama.com/madugula
+- LinkedIn: https://linkedin.com/in/saisrikanthmadugula
+- X: https://x.com/saismadugula
+
+## Education
+- PhD in Computer Science and Engineering (AI/ML & Blockchain), Woxsen University (2023–2027, GPA 4.0)
+- Executive Post Graduate Certificate (EPGC) in Building AI Products, Systems and Services, IIT Kharagpur (2026–2027)
+- Post-Graduate Diploma in Accounting, University of British Columbia (UBC Sauder School of Business, 2014–2016)
+- MBA (PGDM), Indian Institute of Management Ahmedabad (IIM-A, 2011–2013)
+- B.E. in Electronics and Communication Engineering (ECE), Osmania University (2004–2008)
+
+## Research Publications & Preprints
+- Temporal Graph Learning for Forecasting Invoice-Network Liquidity Exposure: An Explainable Machine Learning Framework Using Real-World SME Receivables (arXiv:2611.40989, 2026-11-30): https://arxiv.org/abs/2611.40989 | alphaXiv: https://www.alphaxiv.org/abs/2611.40989
+- Beyond Invoice Volumes: Temporal Network Structure, Maturity Concentration, and Systemic Liquidity Exposure in SME Trade-Credit Networks (arXiv:2611.28876 · Under Review (SN Computer Science), 2026-11-18): https://arxiv.org/abs/2611.28876 | alphaXiv: https://www.alphaxiv.org/abs/2611.28876
+- Atomic Common-Day Invoice Clearing under Causal Daily Scheduling (arXiv:2608.23060, 2026-08-26): https://arxiv.org/abs/2608.23060 | alphaXiv: https://www.alphaxiv.org/abs/2608.23060
+- The Dynamic Verifiable Multi-Agent Human Agentic Loyalty Loop (DVM-HALL) and NHAS (arXiv:2607.13998, 2026-07-18): https://arxiv.org/abs/2607.13998 | alphaXiv: https://www.alphaxiv.org/abs/2607.13998
+- Dynamic Interest Rate Discovery in DeFi: Reverse Kelly Automated Market Maker (rkAMM) (arXiv:2607.04178, 2026-07-07): https://arxiv.org/abs/2607.04178 | alphaXiv: https://www.alphaxiv.org/abs/2607.04178
+- Multilateral Clearing on Invoice Graphs (arXiv:2606.26126, 2026-06-28): https://arxiv.org/abs/2606.26126 | alphaXiv: https://www.alphaxiv.org/abs/2606.26126
+- Explainable AI-Driven Dynamic Loan Pricing on Ethereum (Preprints.org, 2026-05-15): https://scholar.google.com/citations?user=d7IeSFAAAAAJ&hl=en
+- Data Leakage-Free Explainable AI for Decentralized Credit Scoring: A SHAP-Interpretable Approach to Default Prediction (Preprints.org, 2026-04-10): https://scholar.google.com/citations?user=d7IeSFAAAAAJ&hl=en
+- Distributed Ledger Infrastructure for Fiat-Referenced Assets and Real-World Asset Tokenization in the International Financial Services Centre (IFSC): A Protocol Specification and Regulatory Compliance Architecture (Research Square, 2026-02-10): https://www.researchsquare.com/
+- A Multi-Agent AI-Blockchain Framework with Reverse Kelly AMM for Under-Collateralized Real-World Asset Lending (Research Square (rs-8135097), 2025-12-01): https://www.researchsquare.com/article/rs-8135097/v1
+
+## Open-Source Research Artifacts
+- rkAMM-Simulation-Framework: https://github.com/saisrikanthmadugula/rkAMM-Simulation-Framework
+- HALL-NHAS-Simulation: https://github.com/saisrikanthmadugula/HALL-NHAS-Simulation
+- Hugging Face Models (madugula/finbert-sme-risk): https://huggingface.co/madugula
+- Ollama Local Models: https://ollama.com/madugula
