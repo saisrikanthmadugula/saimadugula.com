@@ -57,7 +57,9 @@ def is_target_author(name: str) -> bool:
     clean = re.sub(r"\s+", " ", (name or "").strip().lower())
     if "madugula" not in clean:
         return False
-    return any(tok in clean for tok in ("sai", "srikanth", "s. s.", "s.s."))
+    if "swaroop" in clean or "ruizhong" in clean:
+        return False
+    return ("sai" in clean and "srikanth" in clean) or clean.startswith("s. s. madugula") or clean.startswith("s.s. madugula")
 
 
 def infer_topic(title: str, categories: list) -> str:
