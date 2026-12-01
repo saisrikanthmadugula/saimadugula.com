@@ -26,7 +26,7 @@
     "Malgun Gothic", sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco,
     Consolas, monospace;
-  --max-width: 1080px;
+  --max-width: 1160px;
 }
 
 [data-theme="dark"] {
