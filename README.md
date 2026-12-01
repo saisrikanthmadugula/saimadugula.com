@@ -15,5 +15,3 @@ Minimalist, WCAG 2.2 AA/AAA accessible static personal website for **Sai Srikant
 - `scripts/sync_research.py` — Standard-library Python script that merges arXiv, alphaXiv, ORCID, and OpenAlex into `public/data/publications.json`.
 - `.github/workflows/deploy-pages.yml` — Automated GitHub Pages build & deploy workflow.
 - `.github/workflows/sync-research.yml` — Automated weekly research sync workflow (auto-commits to `main`).
-
-See `DEPLOY_GITHUB_PAGES.md` and `HOSTINGER_DNS_GUIDE.md` for full setup instructions.
