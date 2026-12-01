@@ -4,7 +4,7 @@
 Sources:
 1. arXiv Atom API + official arXiv author page (madugula_s_1)
 2. Deterministic alphaXiv URL mapping (https://www.alphaxiv.org/abs/<id>)
-3. ORCID Public API (0000-0001-6479-8443) for non-arXiv works
+3. ORCID Public API (0000-0001-6479-8443) for non-arXiv works (deduplicated against arXiv, DOI, URL, and title)
 4. OpenAlex API (free, no API key) for live citation counts
 
 Merges cleanly with data/manual_publications.json and writes:
@@ -32,7 +32,7 @@ OUT_SITEMAP_PATH = ROOT / "public" / "sitemap.xml"
 ORCID_ID = "0000-0001-6479-8443"
 ARXIV_AUTHOR_PAGE = "https://arxiv.org/a/madugula_s_1.html"
 CONTACT_EMAIL = "hello@saimadugula.com"
-USER_AGENT = f"SaiMadugulaSiteSync/2.0 (mailto:{CONTACT_EMAIL})"
+USER_AGENT = f"SaiMadugulaSiteSync/2.1 (mailto:{CONTACT_EMAIL})"
 
 ATOM_NS = {
     "a": "http://www.w3.org/2005/Atom",
@@ -53,6 +53,32 @@ def norm_title(title: str) -> str:
     return re.sub(r"[^a-z0-9]+", "", (title or "").lower())
 
 
+def title_prefix_key(title: str) -> str:
+    """Normalized main title before subtitle colon, used to catch subtitle variants."""
+    main_part = (title or "").split(":", 1)[0]
+    normed = norm_title(main_part)
+    return normed if len(normed) >= 24 else ""
+
+
+def norm_doi(doi: str) -> str:
+    d = (doi or "").strip().lower()
+    d = re.sub(r"^https?://(dx\.)?doi\.org/", "", d)
+    return d
+
+
+def extract_arxiv_id(text: str) -> str:
+    if not text:
+        return ""
+    m = re.search(r"(?:arxiv\.org/(?:abs|pdf)/|10\.48550/arxiv\.|arxiv:)(\d{4}\.\d{4,5})", text, re.I)
+    return m.group(1) if m else ""
+
+
+def norm_url(url: str) -> str:
+    u = (url or "").strip().lower()
+    u = re.sub(r"^https?://(www\.)?", "", u)
+    return u.rstrip("/")
+
+
 def is_target_author(name: str) -> bool:
     clean = re.sub(r"\s+", " ", (name or "").strip().lower())
     if "madugula" not in clean:
@@ -60,6 +86,17 @@ def is_target_author(name: str) -> bool:
     if "swaroop" in clean or "ruizhong" in clean:
         return False
     return ("sai" in clean and "srikanth" in clean) or clean.startswith("s. s. madugula") or clean.startswith("s.s. madugula")
+
+
+def is_excluded_work(paper: dict) -> bool:
+    title = (paper.get("title") or "").lower()
+    authors = " ".join(paper.get("authors") or []).lower()
+    pid = str(paper.get("id") or "").lower()
+    if "swaroop" in authors or "ruizhong" in authors or "passkey entry protocol" in title or "2101.09381" in pid:
+        return True
+    if "distributed ledger infrastructure for fiat-referenced assets" in title or "ifsca tokenization network" in title:
+        return True
+    return False
 
 
 def infer_topic(title: str, categories: list) -> str:
@@ -187,10 +224,14 @@ def fetch_orcid_works() -> list:
                 eval_str = (eid.get("external-id-value") or "").strip()
                 if etype == "doi" and eval_str:
                     doi = eval_str
+                    if not arxiv_id:
+                        arxiv_id = extract_arxiv_id(eval_str) or None
                 elif etype == "arxiv" and eval_str:
                     arxiv_id = re.sub(r"v\d+$", "", eval_str.replace("arXiv:", "").strip())
 
             link_url = ((ws.get("url") or {}).get("value") or "").strip()
+            if not arxiv_id and link_url:
+                arxiv_id = extract_arxiv_id(link_url) or None
             if not link_url and doi:
                 link_url = f"https://doi.org/{doi}"
 
@@ -233,11 +274,17 @@ def fetch_openalex_citations() -> dict:
         for work in data.get("results", []):
             count = int(work.get("cited_by_count") or 0)
             title = work.get("display_name") or work.get("title") or ""
-            doi = (work.get("doi") or "").replace("https://doi.org/", "").strip().lower()
+            doi = norm_doi(work.get("doi") or "")
+            ax_id = extract_arxiv_id(doi) or extract_arxiv_id(work.get("id") or "")
             if title:
                 citations[norm_title(title)] = max(citations.get(norm_title(title), 0), count)
+                pk = title_prefix_key(title)
+                if pk:
+                    citations[f"prefix:{pk}"] = max(citations.get(f"prefix:{pk}", 0), count)
             if doi:
                 citations[f"doi:{doi}"] = max(citations.get(f"doi:{doi}", 0), count)
+            if ax_id:
+                citations[f"arxiv:{ax_id}"] = max(citations.get(f"arxiv:{ax_id}", 0), count)
     except Exception as exc:
         print(f"[warn] OpenAlex API fetch failed: {exc}", file=sys.stderr)
     return citations
@@ -309,47 +356,150 @@ def write_sitemap(today: str) -> None:
     OUT_SITEMAP_PATH.write_text(xml, encoding="utf-8")
 
 
+def register_keys(paper: dict, pid: str, lookup: dict) -> None:
+    """Register all canonical identifiers for a record so duplicates map back to it."""
+    lookup[f"id:{pid.lower()}"] = pid
+    nt = norm_title(paper.get("title", ""))
+    if nt:
+        lookup.setdefault(f"title:{nt}", pid)
+    pk = title_prefix_key(paper.get("title", ""))
+    if pk:
+        lookup.setdefault(f"prefix:{pk}", pid)
+    doi = norm_doi(paper.get("doi", ""))
+    if doi:
+        lookup.setdefault(f"doi:{doi}", pid)
+    ax_id = (
+        extract_arxiv_id(pid)
+        or extract_arxiv_id(doi)
+        or extract_arxiv_id((paper.get("links") or {}).get("abstract", ""))
+    )
+    if ax_id:
+        lookup.setdefault(f"arxiv:{ax_id}", pid)
+        lookup.setdefault(f"doi:10.48550/arxiv.{ax_id}", pid)
+    for url_val in (paper.get("links") or {}).values():
+        nu = norm_url(url_val)
+        if nu:
+            lookup.setdefault(f"url:{nu}", pid)
+
+
+def find_existing_id(incoming: dict, lookup: dict) -> str:
+    pid = incoming.get("id", "")
+    doi = norm_doi(incoming.get("doi", ""))
+    ax_id = (
+        extract_arxiv_id(pid)
+        or extract_arxiv_id(doi)
+        or extract_arxiv_id((incoming.get("links") or {}).get("abstract", ""))
+    )
+    nt = norm_title(incoming.get("title", ""))
+    pk = title_prefix_key(incoming.get("title", ""))
+
+    candidate_keys = [f"id:{pid.lower()}"]
+    if ax_id:
+        candidate_keys.extend([f"arxiv:{ax_id}", f"id:{ax_id}", f"doi:10.48550/arxiv.{ax_id}"])
+    if doi:
+        candidate_keys.append(f"doi:{doi}")
+    if nt:
+        candidate_keys.append(f"title:{nt}")
+    if pk:
+        candidate_keys.append(f"prefix:{pk}")
+    for url_val in (incoming.get("links") or {}).values():
+        nu = norm_url(url_val)
+        if nu:
+            candidate_keys.append(f"url:{nu}")
+
+    for k in candidate_keys:
+        if k in lookup:
+            return lookup[k]
+    return ""
+
+
+def merge_into_original(original: dict, duplicate: dict) -> None:
+    """Keep original record intact while absorbing missing links, DOI, or higher citation count."""
+    original.setdefault("links", {})
+    for k, v in (duplicate.get("links") or {}).items():
+        if v and not original["links"].get(k):
+            original["links"][k] = v
+    if duplicate.get("doi") and not original.get("doi"):
+        original["doi"] = duplicate["doi"]
+    dup_c = int(duplicate.get("citationCount") or 0)
+    if dup_c > int(original.get("citationCount") or 0):
+        original["citationCount"] = dup_c
+
+
+def deduplicate_papers(papers: list) -> list:
+    """Remove ORCID duplicate entries while preserving original curated/arXiv records."""
+    source_rank = {"arXiv": 0, "Preprints.org": 1, "Research Square": 1, "ORCID": 2}
+    ordered = sorted(
+        papers,
+        key=lambda p: (
+            0 if p.get("source") != "ORCID" else 1,
+            source_rank.get(p.get("source", ""), 1),
+        ),
+    )
+    kept = {}
+    lookup = {}
+    for item in ordered:
+        if is_excluded_work(item):
+            continue
+        existing_id = find_existing_id(item, lookup)
+        if existing_id:
+            merge_into_original(kept[existing_id], item)
+            register_keys(kept[existing_id], existing_id, lookup)
+        else:
+            pid = item["id"]
+            kept[pid] = item
+            register_keys(item, pid, lookup)
+    return list(kept.values())
+
+
 def main() -> None:
     base = json.loads(MANUAL_PATH.read_text(encoding="utf-8"))
     merged_by_id = {}
-    title_to_id = {}
+    lookup = {}
 
+    # 1. Load manual_publications.json first as authoritative curated baseline
     for paper in base.get("papers", []):
+        if is_excluded_work(paper):
+            continue
         pid = paper["id"]
         merged_by_id[pid] = paper
-        title_to_id[norm_title(paper["title"])] = pid
+        register_keys(paper, pid, lookup)
 
+    # 2. Fetch live arXiv first, then ORCID — duplicates merge into original and are dropped
     for incoming in fetch_arxiv_papers() + fetch_orcid_works():
-        pid = incoming["id"]
-        nt = norm_title(incoming["title"])
-        existing_id = pid if pid in merged_by_id else title_to_id.get(nt)
+        if is_excluded_work(incoming):
+            continue
+        existing_id = find_existing_id(incoming, lookup)
         if existing_id:
-            cur = merged_by_id[existing_id]
-            cur.setdefault("links", {})
-            for k, v in incoming.get("links", {}).items():
-                if v and not cur["links"].get(k):
-                    cur["links"][k] = v
-            if incoming.get("doi") and not cur.get("doi"):
-                cur["doi"] = incoming["doi"]
+            merge_into_original(merged_by_id[existing_id], incoming)
+            register_keys(merged_by_id[existing_id], existing_id, lookup)
         else:
+            pid = incoming["id"]
             merged_by_id[pid] = incoming
-            title_to_id[nt] = pid
+            register_keys(incoming, pid, lookup)
 
+    deduped = deduplicate_papers(list(merged_by_id.values()))
+
+    # 3. Attach OpenAlex citation counts across title, prefix, DOI, and arXiv ID keys
     openalex_map = fetch_openalex_citations()
     total_citations = 0
-    for paper in merged_by_id.values():
+    for paper in deduped:
         nt = norm_title(paper["title"])
-        doi_key = f"doi:{paper.get('doi', '').lower()}" if paper.get("doi") else ""
+        pk = title_prefix_key(paper["title"])
+        doi_key = f"doi:{norm_doi(paper.get('doi', ''))}" if paper.get("doi") else ""
+        ax_id = extract_arxiv_id(paper.get("id", "")) or extract_arxiv_id(paper.get("doi", ""))
         c = max(
             int(paper.get("citationCount") or 0),
             openalex_map.get(nt, 0),
+            openalex_map.get(f"prefix:{pk}", 0) if pk else 0,
             openalex_map.get(doi_key, 0) if doi_key else 0,
+            openalex_map.get(f"arxiv:{ax_id}", 0) if ax_id else 0,
         )
         paper["citationCount"] = c
         total_citations += c
 
     papers_sorted = sorted(
-        merged_by_id.values(),
+        deduped,
         key=lambda p: (p.get("date", "0000-00-00"), p.get("id", "")),
         reverse=True,
     )
@@ -384,7 +534,7 @@ def main() -> None:
     if not same_content:
         write_sitemap(today)
 
-    print(f"Synced {len(papers_sorted)} publications (OpenAlex total citations: {total_citations}).")
+    print(f"Synced {len(papers_sorted)} unique publications (OpenAlex total citations: {total_citations}).")
 
 
 if __name__ == "__main__":
