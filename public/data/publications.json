@@ -8,7 +8,7 @@
     "OpenAlex"
   ],
   "orcid": "0000-0001-6479-8443",
-  "totalCitations": 9,
+  "totalCitations": 8,
   "citationSource": "OpenAlex (auto-updated weekly)",
   "papers": [
     {
@@ -113,28 +113,8 @@
         "code": "https://github.com/saisrikanthmadugula/HALL-NHAS-Simulation"
       },
       "citationCount": 0,
-      "featured": true
-    },
-    {
-      "id": "doi-10.48550/ARXIV.2607.13998",
-      "source": "ORCID",
-      "title": "The Dynamic Verifiable Multi-Agent Human Agentic Loyalty Loop (DVM-HALL) Model and the Net Human-Agent Score (NHAS) in Autonomous Commerce",
-      "authors": [
-        "Sai Srikanth Madugula"
-      ],
-      "date": "2026-07-15",
-      "venue": "Preprint / Publication",
-      "topic": "agentic-systems",
-      "categories": [
-        "Preprint / Publication"
-      ],
-      "summary": "Indexed via ORCID (Preprint / Publication).",
-      "links": {
-        "abstract": "https://arxiv.org/abs/2607.13998"
-      },
-      "doi": "10.48550/ARXIV.2607.13998",
-      "citationCount": 0,
-      "featured": false
+      "featured": true,
+      "doi": "10.48550/ARXIV.2607.13998"
     },
     {
       "id": "2607.04178",
@@ -159,29 +139,9 @@
         "alphaXiv": "https://www.alphaxiv.org/abs/2607.04178",
         "code": "https://github.com/saisrikanthmadugula/rkAMM-Simulation-Framework"
       },
-      "citationCount": 0,
-      "featured": true
-    },
-    {
-      "id": "doi-10.48550/ARXIV.2607.04178",
-      "source": "ORCID",
-      "title": "Dynamic Interest Rate Discovery in Decentralized Finance: A Reverse Kelly Automated Market Maker for Risk-Adjusted Lending",
-      "authors": [
-        "Sai Srikanth Madugula"
-      ],
-      "date": "2026-07-05",
-      "venue": "Preprint / Publication",
-      "topic": "defi-rkamm",
-      "categories": [
-        "Preprint / Publication"
-      ],
-      "summary": "Indexed via ORCID (Preprint / Publication).",
-      "links": {
-        "abstract": "https://arxiv.org/abs/2607.04178"
-      },
-      "doi": "10.48550/ARXIV.2607.04178",
       "citationCount": 1,
-      "featured": false
+      "featured": true,
+      "doi": "10.21203/rs.3.rs-8135097/v1"
     },
     {
       "id": "2606.26126",
@@ -205,29 +165,9 @@
         "pdf": "https://arxiv.org/pdf/2606.26126",
         "alphaXiv": "https://www.alphaxiv.org/abs/2606.26126"
       },
-      "citationCount": 0,
-      "featured": false
-    },
-    {
-      "id": "doi-10.48550/ARXIV.2606.26126",
-      "source": "ORCID",
-      "title": "Multilateral Clearing on Invoice Graphs: Path Enabled Compensation Versus Cycle Restricted Netting",
-      "authors": [
-        "Sai Srikanth Madugula"
-      ],
-      "date": "2026-06-03",
-      "venue": "Preprint / Publication",
-      "topic": "trade-credit",
-      "categories": [
-        "Preprint / Publication"
-      ],
-      "summary": "Indexed via ORCID (Preprint / Publication).",
-      "links": {
-        "abstract": "https://arxiv.org/abs/2606.26126"
-      },
-      "doi": "10.48550/ARXIV.2606.26126",
       "citationCount": 1,
-      "featured": false
+      "featured": false,
+      "doi": "10.48550/ARXIV.2606.26126"
     },
     {
       "id": "preprints-2026-eth-loan-pricing",
@@ -249,8 +189,9 @@
       "links": {
         "abstract": "https://www.preprints.org/manuscript/202605.1749"
       },
-      "citationCount": 0,
-      "featured": false
+      "citationCount": 4,
+      "featured": false,
+      "doi": "10.2139/ssrn.6748025"
     },
     {
       "id": "preprints-2026-shap-credit",
@@ -275,52 +216,6 @@
       "citationCount": 2,
       "featured": false,
       "doi": "10.20944/preprints202606.0556.v1"
-    },
-    {
-      "id": "doi-10.2139/ssrn.6748025",
-      "source": "ORCID",
-      "title": "Explainable AI-Driven Dynamic Loan Pricing on Ethereum: Integration of SHAP-Interpretable Risk Models, Reverse Kelly AMM, and Blockchain Trust Mechanisms",
-      "authors": [
-        "Sai Srikanth Madugula"
-      ],
-      "date": "2026-01-01",
-      "venue": "Preprint / Publication",
-      "topic": "defi-rkamm",
-      "categories": [
-        "Preprint / Publication"
-      ],
-      "summary": "Indexed via ORCID (Preprint / Publication).",
-      "links": {
-        "abstract": "https://doi.org/10.2139/ssrn.6748025"
-      },
-      "doi": "10.2139/ssrn.6748025",
-      "citationCount": 4,
-      "featured": false
-    },
-    {
-      "id": "rs-8135097",
-      "source": "Research Square",
-      "title": "A Multi-Agent AI-Blockchain Framework with Reverse Kelly AMM for Under-Collateralized Real-World Asset Lending",
-      "authors": [
-        "Sai Srikanth Madugula",
-        "Peplluis Esteva de la Rosa"
-      ],
-      "date": "2025-12-01",
-      "venue": "Research Square (rs-8135097)",
-      "topic": "defi-rkamm",
-      "categories": [
-        "Multi-Agent Systems",
-        "rkAMM",
-        "RWA Lending"
-      ],
-      "summary": "Integrates AI Risk Assessment Agents, Reverse Kelly AMM Pricing Agents, and Smart Contract Enforcement Agents. Across a 10,000-loan ablation study, the Reverse Kelly strategy achieved a 14.3% annualized growth rate with lower max drawdown (18.2%) and loss ratio (8.1%) than fixed and proportional baselines.",
-      "links": {
-        "abstract": "https://www.researchsquare.com/article/rs-8135097/v1",
-        "code": "https://github.com/saisrikanthmadugula/rkAMM-Simulation-Framework"
-      },
-      "citationCount": 1,
-      "featured": false,
-      "doi": "10.21203/rs.3.rs-8135097/v1"
     },
     {
       "id": "orcid-98071353",
