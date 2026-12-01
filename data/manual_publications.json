@@ -8,7 +8,7 @@
     "OpenAlex"
   ],
   "orcid": "0000-0001-6479-8443",
-  "totalCitations": 0,
+  "totalCitations": 8,
   "citationSource": "OpenAlex (auto-updated weekly)",
   "papers": [
     {
@@ -68,7 +68,7 @@
     {
       "id": "2608.23060",
       "source": "arXiv",
-      "title": "Atomic Common-Day Invoice Clearing under Causal Daily Scheduling",
+      "title": "Atomic Common-Day Invoice Clearing under Causal Daily Scheduling: Path-Enabled and Bounded-Cycle Policies",
       "authors": [
         "Sai Srikanth Madugula",
         "Peplluis Esteva de la Rosa",
@@ -93,7 +93,7 @@
     {
       "id": "2607.13998",
       "source": "arXiv",
-      "title": "The Dynamic Verifiable Multi-Agent Human Agentic Loyalty Loop (DVM-HALL) and NHAS",
+      "title": "The Dynamic Verifiable Multi-Agent Human Agentic Loyalty Loop (DVM-HALL) Model and the Net Human-Agent Score (NHAS) in Autonomous Commerce",
       "authors": [
         "Sai Srikanth Madugula",
         "Peplluis Esteva de la Rosa"
@@ -113,12 +113,13 @@
         "code": "https://github.com/saisrikanthmadugula/HALL-NHAS-Simulation"
       },
       "citationCount": 0,
-      "featured": true
+      "featured": true,
+      "doi": "10.48550/ARXIV.2607.13998"
     },
     {
       "id": "2607.04178",
       "source": "arXiv",
-      "title": "Dynamic Interest Rate Discovery in DeFi: Reverse Kelly Automated Market Maker (rkAMM)",
+      "title": "Dynamic Interest Rate Discovery in Decentralized Finance: A Reverse Kelly Automated Market Maker for Risk-Adjusted Lending",
       "authors": [
         "Sai Srikanth Madugula",
         "Peplluis Esteva de la Rosa",
@@ -138,13 +139,14 @@
         "alphaXiv": "https://www.alphaxiv.org/abs/2607.04178",
         "code": "https://github.com/saisrikanthmadugula/rkAMM-Simulation-Framework"
       },
-      "citationCount": 0,
-      "featured": true
+      "citationCount": 1,
+      "featured": true,
+      "doi": "10.21203/rs.3.rs-8135097/v1"
     },
     {
       "id": "2606.26126",
       "source": "arXiv",
-      "title": "Multilateral Clearing on Invoice Graphs",
+      "title": "Multilateral Clearing on Invoice Graphs: Path Enabled Compensation Versus Cycle Restricted Netting",
       "authors": [
         "Sai Srikanth Madugula",
         "Peplluis Esteva de la Rosa",
@@ -163,13 +165,14 @@
         "pdf": "https://arxiv.org/pdf/2606.26126",
         "alphaXiv": "https://www.alphaxiv.org/abs/2606.26126"
       },
-      "citationCount": 0,
-      "featured": false
+      "citationCount": 1,
+      "featured": false,
+      "doi": "10.48550/ARXIV.2606.26126"
     },
     {
       "id": "preprints-2026-eth-loan-pricing",
       "source": "Preprints.org",
-      "title": "Explainable AI-Driven Dynamic Loan Pricing on Ethereum",
+      "title": "Explainable AI-Driven Dynamic Loan Pricing on Ethereum: Integration of SHAP-Interpretable Risk Models, Reverse Kelly AMM, and Blockchain Trust Mechanisms",
       "authors": [
         "Sai Srikanth Madugula",
         "Peplluis Esteva de la Rosa"
@@ -186,8 +189,9 @@
       "links": {
         "abstract": "https://www.preprints.org/manuscript/202605.1749"
       },
-      "citationCount": 0,
-      "featured": false
+      "citationCount": 4,
+      "featured": false,
+      "doi": "10.2139/ssrn.6748025"
     },
     {
       "id": "preprints-2026-shap-credit",
@@ -209,30 +213,112 @@
       "links": {
         "abstract": "https://www.preprints.org/manuscript/202606.0556"
       },
+      "citationCount": 2,
+      "featured": false,
+      "doi": "10.20944/preprints202606.0556.v1"
+    },
+    {
+      "id": "orcid-98071353",
+      "source": "ORCID",
+      "title": "Is e-RUPI the Panacea for Direct Benefit Transfer (DBT) in India?",
+      "authors": [
+        "Sai Srikanth Madugula"
+      ],
+      "date": "2021-08-04",
+      "venue": "Medium",
+      "topic": "defi-rkamm",
+      "categories": [
+        "Medium"
+      ],
+      "summary": "Indexed via ORCID (Medium).",
+      "links": {
+        "abstract": "https://medium.com/@ssmadugula/is-e-rupi-the-panacea-for-direct-benefit-transfer-dbt-in-india-51b1bd5067a7"
+      },
+      "doi": null,
       "citationCount": 0,
       "featured": false
     },
     {
-      "id": "rs-8135097",
-      "source": "Research Square",
-      "title": "A Multi-Agent AI-Blockchain Framework with Reverse Kelly AMM for Under-Collateralized Real-World Asset Lending",
+      "id": "orcid-97795003",
+      "source": "ORCID",
+      "title": "The Unemployment Crisis In India Due To Covid-19 Pandemic.",
       "authors": [
-        "Sai Srikanth Madugula",
-        "Peplluis Esteva de la Rosa"
+        "Sai Srikanth Madugula"
       ],
-      "date": "2025-12-01",
-      "venue": "Research Square (rs-8135097)",
+      "date": "2021-07-29",
+      "venue": "Medium",
       "topic": "defi-rkamm",
       "categories": [
-        "Multi-Agent Systems",
-        "rkAMM",
-        "RWA Lending"
+        "Medium"
       ],
-      "summary": "Integrates AI Risk Assessment Agents, Reverse Kelly AMM Pricing Agents, and Smart Contract Enforcement Agents. Across a 10,000-loan ablation study, the Reverse Kelly strategy achieved a 14.3% annualized growth rate with lower max drawdown (18.2%) and loss ratio (8.1%) than fixed and proportional baselines.",
+      "summary": "Indexed via ORCID (Medium).",
       "links": {
-        "abstract": "https://www.researchsquare.com/article/rs-8135097/v1",
-        "code": "https://github.com/saisrikanthmadugula/rkAMM-Simulation-Framework"
+        "abstract": "https://medium.com/@ssmadugula/the-unemployment-crisis-in-india-due-to-covid-19-pandemic-3aae48e080ab"
       },
+      "doi": null,
+      "citationCount": 0,
+      "featured": false
+    },
+    {
+      "id": "orcid-97795454",
+      "source": "ORCID",
+      "title": "Do Black Economic Lives Matter In the United States of America (USA)?",
+      "authors": [
+        "Sai Srikanth Madugula"
+      ],
+      "date": "2021-07-28",
+      "venue": "Medium",
+      "topic": "defi-rkamm",
+      "categories": [
+        "Medium"
+      ],
+      "summary": "Indexed via ORCID (Medium).",
+      "links": {
+        "abstract": "https://medium.com/@ssmadugula/do-black-economic-lives-matter-in-the-united-states-of-america-usa-7ee34945dfec"
+      },
+      "doi": null,
+      "citationCount": 0,
+      "featured": false
+    },
+    {
+      "id": "orcid-97795669",
+      "source": "ORCID",
+      "title": "Will the Walmart’s PhonePe and Google Pay Duopoly Stifle the Future Digital Economy in India?",
+      "authors": [
+        "Sai Srikanth Madugula"
+      ],
+      "date": "2021-07-26",
+      "venue": "Medium",
+      "topic": "defi-rkamm",
+      "categories": [
+        "Medium"
+      ],
+      "summary": "Indexed via ORCID (Medium).",
+      "links": {
+        "abstract": "https://medium.com/@ssmadugula/will-the-walmarts-phonepe-and-google-pay-duopoly-stifle-the-future-digital-economy-in-india-484fdbd07b31"
+      },
+      "doi": null,
+      "citationCount": 0,
+      "featured": false
+    },
+    {
+      "id": "orcid-97795729",
+      "source": "ORCID",
+      "title": "India Needs to Adopt Digital Currency to Stay at the Forefront of Financial Technology (FinTech).",
+      "authors": [
+        "Sai Srikanth Madugula"
+      ],
+      "date": "2021-07-24",
+      "venue": "Medium",
+      "topic": "defi-rkamm",
+      "categories": [
+        "Medium"
+      ],
+      "summary": "Indexed via ORCID (Medium).",
+      "links": {
+        "abstract": "https://medium.com/@ssmadugula/india-needs-to-adopt-digital-currency-cbdc-to-stay-at-the-forefront-of-financial-technology-fintech-ab231c2bed7"
+      },
+      "doi": null,
       "citationCount": 0,
       "featured": false
     }
