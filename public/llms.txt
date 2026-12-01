@@ -29,12 +29,22 @@
 - Beyond Invoice Volumes: Temporal Network Structure, Maturity Concentration, and Systemic Liquidity Exposure in SME Trade-Credit Networks (arXiv:2611.28876 · Under Review (SN Computer Science), 2026-11-18): https://arxiv.org/abs/2611.28876 | alphaXiv: https://www.alphaxiv.org/abs/2611.28876
 - Atomic Common-Day Invoice Clearing under Causal Daily Scheduling (arXiv:2608.23060, 2026-08-26): https://arxiv.org/abs/2608.23060 | alphaXiv: https://www.alphaxiv.org/abs/2608.23060
 - The Dynamic Verifiable Multi-Agent Human Agentic Loyalty Loop (DVM-HALL) and NHAS (arXiv:2607.13998, 2026-07-18): https://arxiv.org/abs/2607.13998 | alphaXiv: https://www.alphaxiv.org/abs/2607.13998
+- The Dynamic Verifiable Multi-Agent Human Agentic Loyalty Loop (DVM-HALL) Model and the Net Human-Agent Score (NHAS) in Autonomous Commerce (Preprint / Publication, 2026-07-15): https://arxiv.org/abs/2607.13998
 - Dynamic Interest Rate Discovery in DeFi: Reverse Kelly Automated Market Maker (rkAMM) (arXiv:2607.04178, 2026-07-07): https://arxiv.org/abs/2607.04178 | alphaXiv: https://www.alphaxiv.org/abs/2607.04178
+- Dynamic Interest Rate Discovery in Decentralized Finance: A Reverse Kelly Automated Market Maker for Risk-Adjusted Lending (Preprint / Publication, 2026-07-05): https://arxiv.org/abs/2607.04178
 - Multilateral Clearing on Invoice Graphs (arXiv:2606.26126, 2026-06-28): https://arxiv.org/abs/2606.26126 | alphaXiv: https://www.alphaxiv.org/abs/2606.26126
+- Multilateral Clearing on Invoice Graphs: Path Enabled Compensation Versus Cycle Restricted Netting (Preprint / Publication, 2026-06-03): https://arxiv.org/abs/2606.26126
 - Explainable AI-Driven Dynamic Loan Pricing on Ethereum (Preprints.org, 2026-05-15): https://scholar.google.com/citations?user=d7IeSFAAAAAJ&hl=en
 - Data Leakage-Free Explainable AI for Decentralized Credit Scoring: A SHAP-Interpretable Approach to Default Prediction (Preprints.org, 2026-04-10): https://scholar.google.com/citations?user=d7IeSFAAAAAJ&hl=en
 - Distributed Ledger Infrastructure for Fiat-Referenced Assets and Real-World Asset Tokenization in the International Financial Services Centre (IFSC): A Protocol Specification and Regulatory Compliance Architecture (Research Square, 2026-02-10): https://www.researchsquare.com/
+- Explainable AI-Driven Dynamic Loan Pricing on Ethereum: Integration of SHAP-Interpretable Risk Models, Reverse Kelly AMM, and Blockchain Trust Mechanisms (Preprint / Publication, 2026-01-01): https://doi.org/10.2139/ssrn.6748025
 - A Multi-Agent AI-Blockchain Framework with Reverse Kelly AMM for Under-Collateralized Real-World Asset Lending (Research Square (rs-8135097), 2025-12-01): https://www.researchsquare.com/article/rs-8135097/v1
+- Is e-RUPI the Panacea for Direct Benefit Transfer (DBT) in India? (Medium, 2021-08-04): https://medium.com/@ssmadugula/is-e-rupi-the-panacea-for-direct-benefit-transfer-dbt-in-india-51b1bd5067a7
+- The Unemployment Crisis In India Due To Covid-19 Pandemic. (Medium, 2021-07-29): https://medium.com/@ssmadugula/the-unemployment-crisis-in-india-due-to-covid-19-pandemic-3aae48e080ab
+- Do Black Economic Lives Matter In the United States of America (USA)? (Medium, 2021-07-28): https://medium.com/@ssmadugula/do-black-economic-lives-matter-in-the-united-states-of-america-usa-7ee34945dfec
+- Will the Walmart’s PhonePe and Google Pay Duopoly Stifle the Future Digital Economy in India? (Medium, 2021-07-26): https://medium.com/@ssmadugula/will-the-walmarts-phonepe-and-google-pay-duopoly-stifle-the-future-digital-economy-in-india-484fdbd07b31
+- India Needs to Adopt Digital Currency to Stay at the Forefront of Financial Technology (FinTech). (Medium, 2021-07-24): https://medium.com/@ssmadugula/india-needs-to-adopt-digital-currency-cbdc-to-stay-at-the-forefront-of-financial-technology-fintech-ab231c2bed7
+- An Enhanced Passkey Entry Protocol for Secure Simple Pairing in Bluetooth (arXiv:2101.09381, 2021-01-22): https://arxiv.org/abs/2101.09381 | alphaXiv: https://www.alphaxiv.org/abs/2101.09381
 
 ## Open-Source Research Artifacts
 - rkAMM-Simulation-Framework: https://github.com/saisrikanthmadugula/rkAMM-Simulation-Framework
